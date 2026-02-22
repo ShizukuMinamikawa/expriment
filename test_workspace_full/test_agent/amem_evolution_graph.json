@@ -1,0 +1,18 @@
+[
+  {
+    "id": "3969b813",
+    "content": "Step 1: Wash the apple. Step 2: Use a knife to cut it.",
+    "tags": [],
+    "links": [
+      "a8b8c444"
+    ]
+  },
+  {
+    "id": "a8b8c444",
+    "content": "Warning: I accidentally cut my finger when cutting apple last time.",
+    "tags": [],
+    "links": [
+      "3969b813"
+    ]
+  }
+]

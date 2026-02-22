@@ -1,0 +1,27 @@
+[
+  {
+    "id": "897b9c9a",
+    "content": "Task: -= Welcome to TextWorld, ALFRED! =-\nLogs:\nAct: look at alarmclock -> Obs: Nothing happens....\nAct: look at alarmclock -> Obs: Nothing happens....\nAct: look around -> Obs: Nothing happens....\nAct: look at bed -> Obs: Nothing happens....\nAct: look at nightstand -> Obs: Nothing happens....\nAct: look at dresser -> Obs: Nothing happens....\nAct: look at bed -> Obs: Nothing happens....\nAct: open dresser -> Obs: Nothing happens....\nAct: look at dresser -> Obs: Nothing happens....\nAct: look -> Obs: You are in the middle of a room. Looking quickly a...\nAct: examine dresser -> Obs: Nothing happens....\nAct: open dresser -> Obs: Nothing happens....\nAct: examine dresser -> Obs: Nothing happens....\nAct: examine dresser -> Obs: Nothing happens....",
+    "tags": [],
+    "links": [
+      "4333bfc0"
+    ]
+  },
+  {
+    "id": "4333bfc0",
+    "content": "Task: Your task is to: look at alarmclock under the desklamp.\nLogs:\nAct: look at alarmclock -> Obs: Nothing happens....\nAct: turn on desklamp -> Obs: Nothing happens....\nAct: look at alarmclock under the desklamp -> Obs: Nothing happens....\nAct: turn on desklamp -> Obs: Nothing happens....\nAct: look at alarmclock -> Obs: Nothing happens....\nAct: turn on desklamp -> Obs: Nothing happens....\nAct: look at alarmclock under the desklamp -> Obs: Nothing happens....\nAct: turn on alarmclock -> Obs: Nothing happens....\nAct: turn on desklamp -> Obs: Nothing happens....\nAct: look at alarmclock under the desklamp -> Obs: Nothing happens....\nAct: turn on alarmclock -> Obs: Nothing happens....\nAct: turn on desklamp -> Obs: Nothing happens....\nAct: look at alarmclock under the desklamp -> Obs: Nothing happens....\nAct: turn on desklamp -> Obs: Nothing happens....",
+    "tags": [],
+    "links": [
+      "897b9c9a",
+      "ee8b2a05"
+    ]
+  },
+  {
+    "id": "ee8b2a05",
+    "content": "Task: Your task is to: look at alarmclock under the desklamp.\nLogs:\nAct: go to desk 1 -> Obs: You arrive at desk 1. On the desk 1, you see a alarmclock 1, a bowl 1, a cd 2, a cd 1, a mug 2, a mu...\nAct: look at alarmclock 1 under the desklamp -> Obs: Nothing happens.\nAct: look at desklamp -> Obs: Nothing happens.\nAct: look at alarmclock 1 -> Obs: Nothing happens.\nAct: look at alarmclock under desklamp -> Obs: Nothing happens.\nAct: look at alarmclock under desklamp -> Obs: Nothing happens.\nAct: look at desklamp -> Obs: Nothing happens.\nAct: look at alarmclock -> Obs: Nothing happens.\nAct: look at alarmclock under desklamp -> Obs: Nothing happens.\nAct: look under desklamp -> Obs: Nothing happens.\nAct: turn on desklamp -> Obs: Nothing happens.\nAct: look at alarmclock -> Obs: Nothing happens.\nAct: look at alarmclock under desklamp -> Obs: Nothing happens.\nAct: look at desklamp -> Obs: Nothing happens.",
+    "tags": [],
+    "links": [
+      "4333bfc0"
+    ]
+  }
+]
